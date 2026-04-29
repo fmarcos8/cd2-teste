@@ -25,8 +25,8 @@ API backend em **NestJS** para consulta de endereços via CEP, com cache Redis, 
 #### Clone o repositório
 
 ```bash
-git clone <repo-url>
-cd cep-api
+git clone https://github.com/fmarcos8/cd2-teste
+cd cd2-teste
 ```
 
 #### Inicie os containers com Docker
