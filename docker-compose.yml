@@ -6,8 +6,6 @@ services:
     image: mysql:8.0
     container_name: cep-db
     restart: always
-    env_file:
-      - .env
     environment:
       - MYSQL_ROOT_PASSWORD=root
       - MYSQL_DATABASE=db_cep
@@ -39,8 +37,6 @@ services:
       - /app/node_modules
     ports:
       - '3000:3000'
-    env_file:
-      - .env
     depends_on:
       - db
       - redis
